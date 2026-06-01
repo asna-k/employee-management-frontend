@@ -17,7 +17,7 @@ function Register() {
   const registerUser = () => {
 
     axios.post(
-      "http://127.0.0.1:8000/register/",
+      "https://student-api-project-drf.onrender.com/register/",
       {
         username,
         email,

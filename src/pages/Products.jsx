@@ -21,7 +21,7 @@ function Products() {
 
     axios.get(
 
-      "http://127.0.0.1:8000/products/",
+      "https://student-api-project-drf.onrender.com/products/",
 
       {
 
@@ -61,7 +61,7 @@ function Products() {
 
     axios.post(
 
-      "http://127.0.0.1:8000/products/",
+      "https://student-api-project-drf.onrender.com/products/",
 
       {
 
@@ -109,7 +109,7 @@ function Products() {
 
     axios.delete(
 
-      `http://127.0.0.1:8000/products/${id}/`,
+      `https://student-api-project-drf.onrender.com/products/${id}/`,
 
       {
 
@@ -145,7 +145,7 @@ function Products() {
 
     axios.put(
 
-      `http://127.0.0.1:8000/products/${id}/`,
+      `https://student-api-project-drf.onrender.com/products/${id}/`,
 
       {
 
