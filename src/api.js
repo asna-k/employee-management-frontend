@@ -1,5 +1,5 @@
 import axios from "axios";
 
 export default axios.create({
-  baseURL: "https://employee-api.onrender.com/api/",
+  baseURL: "https://employeemanagement-d7pd.onrender.com/api/",
 });
