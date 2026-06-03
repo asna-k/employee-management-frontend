@@ -23,6 +23,7 @@ function AddEmployee() {
     e.preventDefault();
 
     try {
+      console.log("Employee Data:", employee);
       await axios.post("employees/", employee);
 
       alert("Employee Added Successfully");
